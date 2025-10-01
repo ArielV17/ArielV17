@@ -17,7 +17,7 @@
 - **Nombre:** Ariel Villacrés  
 - **Ocupación:** Estudiante de ESPOL  
 - **Lugar de residencia:** Guayaquil, Ecuador  
-- **Sitio web:** [https://arielv17.github.io/](https://arielv17.github.io/)  
+- **Sitio web:** [(https://ArielV17.github.io/)  ](https://github.com/ArielV17/ArielV17.git)
 
 ---
 
@@ -44,4 +44,4 @@ Descripción: Juego de 3 en Raya que implementa árboles binarios para la toma d
 ## Contacto 📬
 - 📧 Email: charvill@espol.edu.ec  
 - GitHub: [GitHub](ArielV17)  
-- 🌐 [Portafolio](https://arielv17.github.io/)
+- 🌐 [Portafolio]([https://ArielV17.github.io/](https://github.com/ArielV17/ArielV17.git))
